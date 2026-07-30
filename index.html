@@ -1,0 +1,509 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dr.Musfiqur rahman | হৃদরোগ বিশেষজ্ঞ</title>
+<meta name="description" content="আপনার হৃদয়ের যত্নে বিশ্বস্ত সঙ্গী - ১৫+ বছরের অভিজ্ঞতাসম্পন্ন হৃদরোগ বিশেষজ্ঞ">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=Inter:wght@400;500;600;700&family=Noto+Sans+Bengali:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/lucide-static/0.383.0/lucide.min.js" defer></script>
+
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- LOADER -->
+<div class="loader" id="loader">
+  <svg class="loader-heart" width="56" height="56" viewBox="0 0 24 24" fill="currentColor"><path d="M12 21s-6.7-4.35-9.3-8.1C.6 9.9 1.6 6 5 4.9c2-.65 3.9.1 5 1.7 1.1-1.6 3-2.35 5-1.7 3.4 1.1 4.4 5 2.3 8-2.6 3.75-9.3 8.1-9.3 8.1z"/></svg>
+</div>
+
+<!-- ============ NAVBAR ============ -->
+<header class="navbar" id="navbar">
+  <div class="container nav-inner">
+    <a href="#home" class="nav-logo">
+      <span class="logo-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="#fff"><path d="M12 21s-6.7-4.35-9.3-8.1C.6 9.9 1.6 6 5 4.9c2-.65 3.9.1 5 1.7 1.1-1.6 3-2.35 5-1.7 3.4 1.1 4.4 5 2.3 8-2.6 3.75-9.3 8.1-9.3 8.1z"/></svg></span>
+      <span>Dr.Musfiqur Rahman<small>হৃদরোগ বিশেষজ্ঞ, FCPS (Cardiology)</small></span>
+    </a>
+    <nav class="nav-menu">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#services">Services</a>
+      <a href="#testimonials">Testimonials</a>
+      <a href="#faq">FAQ</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="nav-actions">
+      <a href="tel:+01914726066" class="btn btn-outline" style="display:none;" id="navCallBtn">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+        কল করুন
+      </a>
+      <a href="#appointment" class="btn btn-primary">Appointment Book করুন</a>
+    </div>
+    <button class="nav-toggle" id="navToggle" aria-label="মেনু খুলুন">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12h18M3 6h18M3 18h18"/></svg>
+    </button>
+  </div>
+  <!-- mobile menu -->
+  <div id="mobileMenu" style="display:none;background:#fff;box-shadow:var(--shadow-md);">
+    <div class="container" style="display:flex;flex-direction:column;gap:4px;padding:16px 24px 24px;">
+      <a href="#home" style="padding:12px 0;border-bottom:1px solid #EEF1F3;">Home</a>
+      <a href="#about" style="padding:12px 0;border-bottom:1px solid #EEF1F3;">About</a>
+      <a href="#services" style="padding:12px 0;border-bottom:1px solid #EEF1F3;">Services</a>
+      <a href="#testimonials" style="padding:12px 0;border-bottom:1px solid #EEF1F3;">Testimonials</a>
+      <a href="#faq" style="padding:12px 0;border-bottom:1px solid #EEF1F3;">FAQ</a>
+      <a href="#contact" style="padding:12px 0;">Contact</a>
+      <a href="#appointment" class="btn btn-primary" style="margin-top:14px;justify-content:center;">Appointment Book করুন</a>
+    </div>
+  </div>
+</header>
+
+<!-- ============ HERO ============ -->
+<section class="hero" id="home">
+  <svg class="hero-ecg" viewBox="0 0 1440 160" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+    <path d="M0 80 L120 80 L145 40 L170 130 L195 20 L220 80 L340 80 L365 60 L390 100 L415 80 L540 80 L565 40 L590 130 L615 20 L640 80 L760 80 L785 60 L810 100 L835 80 L960 80 L985 40 L1010 130 L1035 20 L1060 80 L1180 80 L1205 60 L1230 100 L1255 80 L1440 80"
+      fill="none" stroke="#0B4F6C" stroke-width="2.5"/>
+  </svg>
+  <div class="container hero-inner">
+    <div class="hero-copy reveal">
+      <span class="hero-badge"><span class="dot"></span> ২৪/৭ ইমারজেন্সি কার্ডিয়াক সাপোর্ট</span>
+      <h1>আপনার <span>হৃদয়ের</span> যত্নে বিশ্বস্ত সঙ্গী</h1>
+      <p class="hero-sub">আধুনিক প্রযুক্তি ও ১৫+ বছরের অভিজ্ঞতা নিয়ে আমরা দিচ্ছি নির্ভরযোগ্য হৃদরোগ চিকিৎসা সেবা — পরীক্ষা থেকে শুরু করে দীর্ঘমেয়াদী পরিচর্যা পর্যন্ত, প্রতিটি ধাপে আপনার পাশে।</p>
+      <div class="hero-cta">
+        <a href="#appointment" class="btn btn-primary">Book Appointment</a>
+        <a href="tel:+01914726066" class="btn btn-outline">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          Call Now
+        </a>
+      </div>
+      <div class="hero-mini-stats">
+        <div><strong>১৫+</strong><span>বছরের অভিজ্ঞতা</span></div>
+        <div><strong>৫০০০+</strong><span>সফল রোগী</span></div>
+        <div><strong>৯৮%</strong><span>সন্তুষ্টির হার</span></div>
+      </div>
+    </div>
+    <div class="hero-visual reveal">
+      <div class="hero-photo-wrap">
+        <div class="hero-halo"></div>
+        <div class="hero-photo">
+          <img src="img/dr.image.jpeg" alt="Dr.Musfiqur Rahman, হৃদরোগ বিশেষজ্ঞ">
+        </div>
+        <div class="hero-floater floater-1">
+          <span class="fi-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.5"><path d="M20 6 9 17l-5-5"/></svg></span>
+          <span>MBBS, FCPS<br><span style="font-weight:400;color:var(--text-muted);">Cardiology</span></span>
+        </div>
+        <div class="hero-floater floater-2">
+          <span class="fi-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.5"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg></span>
+          <span>৫০০০+<br><span style="font-weight:400;color:var(--text-muted);">সুস্থ রোগী</span></span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ STATS BAR ============ -->
+<section class="stats-bar">
+  <div class="container">
+    <div class="stats-card reveal">
+      <div class="stat-item">
+        <span class="stat-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 8v4l3 3"/><circle cx="12" cy="12" r="9"/></svg></span>
+        <span class="stat-number" data-count="15">0</span>+
+        <span class="stat-label">বছরের অভিজ্ঞতা</span>
+      </div>
+      <div class="stat-item">
+        <span class="stat-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg></span>
+        <span class="stat-number" data-count="5000">0</span>+
+        <span class="stat-label">সফল রোগী</span>
+      </div>
+      <div class="stat-item">
+        <span class="stat-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><path d="M22 4 12 14.01l-3-3"/></svg></span>
+        <span class="stat-number" data-count="98">0</span>%
+        <span class="stat-label">সন্তুষ্টি</span>
+      </div>
+      <div class="stat-item">
+        <span class="stat-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg></span>
+        <span class="stat-number" data-count="24">0</span>/৭
+        <span class="stat-label">ইমারজেন্সি সাপোর্ট</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ABOUT ============ -->
+<section class="about" id="about">
+  <div class="container about-inner">
+    <div class="about-photo-wrap reveal">
+      <div class="about-photo">
+        <img src="img/dr.image.jpeg" alt="চেম্বারে Dr.Musfiqur Rahman">
+      </div>
+      <div class="about-exp-badge">
+        <strong>১৫+</strong>
+        <span>বছরের<br>অভিজ্ঞতা</span>
+      </div>
+    </div>
+    <div class="about-content reveal">
+      <span class="eyebrow">আমাদের সম্পর্কে</span>
+      <h2 class="section-title">রোগীর বিশ্বাসই আমাদের সবচেয়ে বড় সম্মান</h2>
+      <p>Dr.Musfiqur Rahman গত ১৫ বছর ধরে হৃদরোগ চিকিৎসায় নিরলসভাবে কাজ করে যাচ্ছেন। দেশ-বিদেশের স্বনামধন্য প্রতিষ্ঠান থেকে প্রশিক্ষণপ্রাপ্ত এই বিশেষজ্ঞ এ পর্যন্ত ৫০০০+ রোগীকে সুস্থ জীবনে ফিরিয়ে দিতে সহায়তা করেছেন। তাঁর লক্ষ্য প্রতিটি রোগীকে ব্যক্তিগত যত্ন ও সর্বাধুনিক চিকিৎসা প্রযুক্তির মাধ্যমে সেবা প্রদান করা।</p>
+      <div class="about-badges">
+        <span class="about-badge"><span class="ab-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg></span> MBBS</span>
+        <span class="about-badge"><span class="ab-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="6"/><path d="M15.5 13.5 17 22l-5-3-5 3 1.5-8.5"/></svg></span> FCPS (Cardiology)</span>
+        <span class="about-badge"><span class="ab-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 21h18M5 21V7l8-4v18M13 21V11l6 3v7"/></svg></span> ফেলোশিপ, কার্ডিওলজি</span>
+        <span class="about-badge"><span class="ab-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg></span> সদস্য, কার্ডিয়াক সোসাইটি</span>
+      </div>
+      <a href="#appointment" class="btn btn-primary">অ্যাপয়েন্টমেন্ট নিন</a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SERVICES ============ -->
+<section class="services" id="services">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">আমাদের সেবাসমূহ</span>
+      <h2 class="section-title">Services &amp; Specializations</h2>
+      <p class="section-sub" style="margin-left:auto;margin-right:auto;">আধুনিক যন্ত্রপাতি ও অভিজ্ঞ টিমের মাধ্যমে হৃদরোগ সংক্রান্ত সকল প্রকার সেবা এক ছাদের নিচে।</p>
+    </div>
+    <div class="slider-wrap reveal">
+      <div class="slider-track" id="serviceSlider">
+        <div class="service-card">
+          <span class="service-icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83"/><circle cx="12" cy="12" r="3"/></svg></span>
+          <h3>অ্যানজিওগ্রাফি</h3>
+          <p>হৃদপিণ্ডের রক্তনালীর সঠিক অবস্থা নির্ণয়ের জন্য নির্ভুল ও নিরাপদ পরীক্ষা।</p>
+        </div>
+        <div class="service-card">
+          <span class="service-icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg></span>
+          <h3>অ্যানজিওপ্লাস্টি</h3>
+          <p>ব্লক হয়ে যাওয়া ধমনী খুলে স্বাভাবিক রক্ত সঞ্চালন নিশ্চিত করার আধুনিক পদ্ধতি।</p>
+        </div>
+        <div class="service-card">
+          <span class="service-icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 8h10M7 12h10M7 16h6"/></svg></span>
+          <h3>ECG / Echocardiogram</h3>
+          <p>হৃদস্পন্দন ও হার্টের গঠন বিশ্লেষণে দ্রুত ও নির্ভুল ডায়াগনস্টিক টেস্ট।</p>
+        </div>
+        <div class="service-card">
+          <span class="service-icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><path d="M12 21s-6.7-4.35-9.3-8.1C.6 9.9 1.6 6 5 4.9c2-.65 3.9.1 5 1.7 1.1-1.6 3-2.35 5-1.7 3.4 1.1 4.4 5 2.3 8-2.6 3.75-9.3 8.1-9.3 8.1z"/></svg></span>
+          <h3>বাইপাস সার্জারি কনসালটেশন</h3>
+          <p>জটিল হার্ট সার্জারির পূর্বে বিশেষজ্ঞ পরামর্শ ও সম্পূর্ণ চিকিৎসা পরিকল্পনা।</p>
+        </div>
+        <div class="service-card">
+          <span class="service-icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><path d="M4 12h4l2-7 4 14 2-7h4"/></svg></span>
+          <h3>হাইপারটেনশন ম্যানেজমেন্ট</h3>
+          <p>উচ্চ রক্তচাপ নিয়ন্ত্রণে দীর্ঘমেয়াদী ও ব্যক্তিগতকৃত চিকিৎসা পরিকল্পনা।</p>
+        </div>
+        <div class="service-card">
+          <span class="service-icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><path d="M13 2 3 14h9l-1 8 10-12h-9l1-8z"/></svg></span>
+          <h3>কার্ডিয়াক রিহ্যাবিলিটেশন</h3>
+          <p>হার্ট অ্যাটাক বা সার্জারি পরবর্তী সুস্থতার জন্য সুপরিকল্পিত পুনর্বাসন কর্মসূচি।</p>
+        </div>
+      </div>
+      <div class="slider-nav">
+        <button id="svcPrev" aria-label="আগের সেবা"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m15 18-6-6 6-6"/></svg></button>
+        <button id="svcNext" aria-label="পরবর্তী সেবা"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m9 18 6-6-6-6"/></svg></button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ WHY CHOOSE US ============ -->
+<section class="why">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">কেন আমাদের বেছে নেবেন</span>
+      <h2 class="section-title">Why Choose Us</h2>
+      <p class="section-sub" style="margin-left:auto;margin-right:auto;">প্রতিটি রোগীর জন্য সর্বোচ্চ মানের ও নির্ভরযোগ্য সেবা নিশ্চিত করাই আমাদের অঙ্গীকার।</p>
+    </div>
+    <div class="why-grid stagger reveal">
+      <div class="why-item">
+        <span class="why-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M9 9h6v6H9z"/></svg></span>
+        <h3>Modern Equipment</h3>
+        <p>সর্বাধুনিক ডায়াগনস্টিক ও চিকিৎসা যন্ত্রপাতি সহ সুসজ্জিত চেম্বার।</p>
+      </div>
+      <div class="why-item">
+        <span class="why-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg></span>
+        <h3>Experienced Team</h3>
+        <p>অভিজ্ঞ নার্স ও সাপোর্ট স্টাফের সমন্বিত টিম নিয়ে পূর্ণাঙ্গ সেবা।</p>
+      </div>
+      <div class="why-item">
+        <span class="why-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg></span>
+        <h3>Personalized Care</h3>
+        <p>প্রতিটি রোগীর জন্য আলাদা ও ব্যক্তিগতকৃত চিকিৎসা পরিকল্পনা।</p>
+      </div>
+      <div class="why-item">
+        <span class="why-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg></span>
+        <h3>Affordable Package</h3>
+        <p>সাশ্রয়ী মূল্যে মানসম্মত চিকিৎসা ও ইনস্টলমেন্ট সুবিধা।</p>
+      </div>
+      <div class="why-item">
+        <span class="why-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg></span>
+        <h3>Emergency Support</h3>
+        <p>জরুরি প্রয়োজনে ২৪ ঘণ্টা যোগাযোগ ও দ্রুত সাড়া প্রদানের ব্যবস্থা।</p>
+      </div>
+      <div class="why-item">
+        <span class="why-icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg></span>
+        <h3>Online Consultation</h3>
+        <p>দূর থেকেও ভিডিও কলের মাধ্যমে বিশেষজ্ঞ পরামর্শ নেওয়ার সুবিধা।</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ TESTIMONIALS ============ -->
+<section class="testimonials" id="testimonials">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">রোগীদের অভিজ্ঞতা</span>
+      <h2 class="section-title">Patient Testimonials</h2>
+      <p class="section-sub" style="margin-left:auto;margin-right:auto;">আমাদের রোগীদের সন্তুষ্টিই আমাদের সবচেয়ে বড় প্রাপ্তি।</p>
+    </div>
+    <div class="test-slider reveal">
+      <div class="test-track" id="testTrack">
+        <div class="test-slide">
+          <div class="test-card">
+            <div class="test-stars">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg>
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg>
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg>
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg>
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg>
+            </div>
+            <p class="test-text">"ডাক্তার সাহেবের ব্যবহার ও চিকিৎসা পদ্ধতি অসাধারণ। আমার বাবার বাইপাস সার্জারির পুরো প্রক্রিয়ায় তিনি নিজে সব বিষয় বুঝিয়ে দিয়েছেন। এখন আব্বু সম্পূর্ণ সুস্থ।"</p>
+            <div class="test-person">
+              <span class="test-avatar"><img src="IMAGE-3-patient-1.jpg" alt="রোগী রহিম উদ্দিন"></span>
+              <span><strong>রহিম উদ্দিন</strong><span>ঢাকা</span></span>
+            </div>
+          </div>
+        </div>
+        <div class="test-slide">
+          <div class="test-card">
+            <div class="test-stars">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg>
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg>
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg>
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg>
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg>
+            </div>
+            <p class="test-text">"অনলাইন কনসালটেশনের মাধ্যমে বিদেশে থেকেও মায়ের চিকিৎসা করাতে পেরেছি। রিপোর্ট দেখে সাথে সাথেই পরামর্শ দিয়েছেন। খুবই আন্তরিক ডাক্তার।"</p>
+            <div class="test-person">
+              <span class="test-avatar"><img src="IMAGE-4-patient-2.jpg" alt="রোগী সালমা আক্তার"></span>
+              <span><strong>সালমা আক্তার</strong><span>চট্টগ্রাম</span></span>
+            </div>
+          </div>
+        </div>
+        <div class="test-slide">
+          <div class="test-card">
+            <div class="test-stars">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg>
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg>
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg>
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg>
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg>
+            </div>
+            <p class="test-text">"জরুরি অবস্থায় রাত ২টায় ফোন করেছিলাম, সাথে সাথেই পরামর্শ দিয়ে হাসপাতালে যেতে বলেছেন এবং নিজেও এসেছেন। এমন দায়িত্ববান ডাক্তার সচরাচর পাওয়া যায় না।"</p>
+            <div class="test-person">
+              <span class="test-avatar"><img src="IMAGE-5-patient-3.jpg" alt="রোগী কামাল হোসেন"></span>
+              <span><strong>কামাল হোসেন</strong><span>সিলেট</span></span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="test-dots" id="testDots"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ APPOINTMENT ============ -->
+<section class="appointment" id="appointment">
+  <div class="container appt-inner">
+    <div class="appt-info reveal">
+      <span class="eyebrow">যোগাযোগ করুন</span>
+      <h2 class="section-title">অ্যাপয়েন্টমেন্ট বুক করুন</h2>
+      <p>নিচের ফর্মটি পূরণ করুন অথবা সরাসরি কল/হোয়াটসঅ্যাপে যোগাযোগ করুন। আমাদের টিম দ্রুততম সময়ের মধ্যে আপনার সাথে যোগাযোগ করবে।</p>
+      <div class="appt-quick">
+        <a href="tel:+01914726066" class="call">
+          <span class="qi-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg></span>
+          <span>01914726066 এ কল করুন</span>
+        </a>
+        <a href="https://wa.me/8801914726066" target="_blank" rel="noopener" class="wa">
+          <span class="qi-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="#fff"><path d="M20.5 3.5A11.8 11.8 0 0 0 12.04 0C5.5 0 .2 5.3.2 11.84c0 2.08.55 4.1 1.6 5.9L0 24l6.4-1.68a11.8 11.8 0 0 0 5.63 1.43h.01c6.54 0 11.85-5.3 11.85-11.85 0-3.16-1.23-6.14-3.4-8.4zM12.04 21.5h-.01a9.7 9.7 0 0 1-4.94-1.35l-.35-.21-3.68.96.98-3.58-.23-.37a9.68 9.68 0 0 1-1.49-5.14c0-5.36 4.37-9.72 9.73-9.72 2.6 0 5.04 1.01 6.88 2.86a9.65 9.65 0 0 1 2.85 6.87c0 5.36-4.37 9.68-9.74 9.68z"/></svg></span>
+          <span>WhatsApp এ মেসেজ করুন</span>
+        </a>
+      </div>
+      <div class="appt-hours">
+        <h4>চেম্বারের সময়সূচি</h4>
+        <table>
+          <tr><td>শনি - বৃহস্পতি</td><td>বিকাল ৫:০০ - রাত ৯:০০</td></tr>
+          <tr><td>শুক্রবার</td><td>বন্ধ</td></tr>
+          <tr><td>জরুরি সেবা</td><td>২৪ ঘণ্টা উপলব্ধ</td></tr>
+        </table>
+      </div>
+    </div>
+
+    <form class="appt-form reveal" id="apptForm">
+      <div class="form-row">
+        <div class="form-group">
+          <label for="fname">পূর্ণ নাম</label>
+          <input type="text" id="fname" placeholder="আপনার নাম লিখুন" required>
+        </div>
+        <div class="form-group">
+          <label for="fphone">ফোন নাম্বার</label>
+          <input type="tel" id="fphone" placeholder="01XXXXXXXXX" required>
+        </div>
+      </div>
+      <div class="form-row">
+        <div class="form-group">
+          <label for="fdate">তারিখ</label>
+          <input type="date" id="fdate" required>
+        </div>
+        <div class="form-group">
+          <label for="ftime">সময়</label>
+          <input type="time" id="ftime" required>
+        </div>
+      </div>
+      <div class="form-group">
+        <label for="fissue">সমস্যার সংক্ষিপ্ত বিবরণ</label>
+        <textarea id="fissue" placeholder="আপনার সমস্যার কথা সংক্ষেপে লিখুন..."></textarea>
+      </div>
+      <button type="submit" class="btn btn-primary form-submit">অ্যাপয়েন্টমেন্ট কনফার্ম করুন</button>
+      <div class="form-note" id="formNote">✓ ধন্যবাদ! আপনার অনুরোধ গ্রহণ করা হয়েছে, শীঘ্রই যোগাযোগ করা হবে।</div>
+    </form>
+  </div>
+</section>
+
+<!-- ============ HEALTH TIPS / BLOG ============ -->
+<section class="blog">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">হেলথ টিপস</span>
+      <h2 class="section-title">সাম্প্রতিক ব্লগ ও পরামর্শ</h2>
+      <p class="section-sub" style="margin-left:auto;margin-right:auto;">হৃদরোগ প্রতিরোধ ও সুস্থ জীবনযাপন সম্পর্কে আমাদের সর্বশেষ পরামর্শ পড়ুন।</p>
+    </div>
+    <div class="blog-grid stagger reveal">
+      <article class="blog-card">
+        <div class="blog-img"><img src="img/খাদ্যাভ্যাস.png" alt="হার্ট ভালো রাখার খাদ্যাভ্যাস"></div>
+        <div class="blog-body">
+          <span class="blog-tag">খাদ্যাভ্যাস</span>
+          <h3>হার্ট ভালো রাখতে যেসব খাবার এড়িয়ে চলবেন</h3>
+          <p>দৈনন্দিন খাদ্যতালিকায় সামান্য পরিবর্তনেই হৃদরোগের ঝুঁকি অনেকাংশে কমানো সম্ভব।</p>
+          <a href="#" class="blog-link">আরও পড়ুন <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+        </div>
+      </article>
+      <article class="blog-card">
+        <div class="blog-img"><img src="img/লাইফস্টাইল.png" alt="নিয়মিত ব্যায়াম ও হৃদরোগ"></div>
+        <div class="blog-body">
+          <span class="blog-tag">লাইফস্টাইল</span>
+          <h3>প্রতিদিন ৩০ মিনিট হাঁটাই যথেষ্ট কেন?</h3>
+          <p>নিয়মিত হালকা ব্যায়াম কীভাবে হৃদপিণ্ডকে শক্তিশালী ও সুস্থ রাখে তা জেনে নিন।</p>
+          <a href="#" class="blog-link">আরও পড়ুন <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+        </div>
+      </article>
+      <article class="blog-card">
+        <div class="blog-img"><img src="img/প্রতিরোধ.png" alt="নিয়মিত হার্ট চেকআপ"></div>
+        <div class="blog-body">
+          <span class="blog-tag">প্রতিরোধ</span>
+          <h3>কখন নিয়মিত হার্ট চেকআপ জরুরি হয়ে পড়ে</h3>
+          <p>বয়স ও পারিবারিক ইতিহাস অনুযায়ী কখন থেকে নিয়মিত চেকআপ শুরু করবেন জানুন।</p>
+          <a href="#" class="blog-link">আরও পড়ুন <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FAQ ============ -->
+<section class="faq" id="faq">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow">সাধারণ জিজ্ঞাসা</span>
+      <h2 class="section-title">Frequently Asked Questions</h2>
+    </div>
+    <div class="faq-list reveal">
+      <div class="faq-item">
+        <button class="faq-q">কখন হার্ট চেকআপ করানো উচিত?<span class="fq-plus"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg></span></button>
+        <div class="faq-a"><p>৪০ বছর বয়সের পর প্রতি বছর একবার নিয়মিত হার্ট চেকআপ করানো উচিত। তবে পারিবারিক ইতিহাস, ডায়াবেটিস বা উচ্চ রক্তচাপ থাকলে আরও আগে থেকে এবং বেশি ঘনঘন চেকআপ করানো প্রয়োজন।</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">অ্যাপয়েন্টমেন্ট কিভাবে নিবো?<span class="fq-plus"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg></span></button>
+        <div class="faq-a"><p>এই পেজের অ্যাপয়েন্টমেন্ট ফর্ম পূরণ করে, সরাসরি কল করে অথবা হোয়াটসঅ্যাপে মেসেজ দিয়ে সহজেই অ্যাপয়েন্টমেন্ট বুক করতে পারবেন। আমাদের টিম দ্রুত যোগাযোগ করে সময় নিশ্চিত করবে।</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">অ্যানজিওগ্রাফি করাতে কি হাসপাতালে ভর্তি হতে হয়?<span class="fq-plus"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg></span></button>
+        <div class="faq-a"><p>সাধারণত অ্যানজিওগ্রাফি একটি ডে-কেয়ার পদ্ধতি এবং একদিনের মধ্যেই সম্পন্ন হয়। রোগীর শারীরিক অবস্থার ওপর ভিত্তি করে সামান্য পর্যবেক্ষণের প্রয়োজন হতে পারে।</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">জরুরি অবস্থায় কীভাবে যোগাযোগ করবো?<span class="fq-plus"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg></span></button>
+        <div class="faq-a"><p>জরুরি প্রয়োজনে সরাসরি আমাদের হটলাইন নাম্বারে কল করুন, যা ২৪ ঘণ্টা সচল থাকে। গুরুতর পরিস্থিতিতে দ্রুত নিকটস্থ হাসপাতালের ইমারজেন্সিতে যাওয়ার পরামর্শ দেওয়া হয়।</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">অনলাইন কনসালটেশন সুবিধা কি আছে?<span class="fq-plus"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg></span></button>
+        <div class="faq-a"><p>হ্যাঁ, প্রবাসী বা দূরবর্তী রোগীদের জন্য ভিডিও কলের মাধ্যমে অনলাইন কনসালটেশন সুবিধা রয়েছে। পূর্বে রিপোর্ট শেয়ার করলে আরও ভালোভাবে পরামর্শ দেওয়া সম্ভব হয়।</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer class="footer" id="contact">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-col">
+        <a href="#home" class="footer-logo">
+          <span class="logo-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="#fff"><path d="M12 21s-6.7-4.35-9.3-8.1C.6 9.9 1.6 6 5 4.9c2-.65 3.9.1 5 1.7 1.1-1.6 3-2.35 5-1.7 3.4 1.1 4.4 5 2.3 8-2.6 3.75-9.3 8.1-9.3 8.1z"/></svg></span>
+          Dr.Musfiqur Rahman
+        </a>
+        <p>১৫+ বছরের অভিজ্ঞতাসম্পন্ন হৃদরোগ বিশেষজ্ঞ, প্রতিটি রোগীর সুস্থতাই আমাদের মূল লক্ষ্য।</p>
+        <div class="footer-social">
+          <a href="#" aria-label="Facebook"><svg width="17" height="17" viewBox="0 0 24 24" fill="#fff"><path d="M22 12a10 10 0 1 0-11.56 9.87v-6.98H7.9V12h2.54V9.8c0-2.5 1.5-3.89 3.78-3.89 1.1 0 2.24.2 2.24.2v2.46h-1.26c-1.24 0-1.63.77-1.63 1.56V12h2.78l-.44 2.89h-2.34v6.98A10 10 0 0 0 22 12z"/></svg></a>
+          <a href="#" aria-label="YouTube"><svg width="17" height="17" viewBox="0 0 24 24" fill="#fff"><path d="M23 12s0-3.6-.46-5.3a3 3 0 0 0-2.1-2.1C18.7 4 12 4 12 4s-6.7 0-8.44.6a3 3 0 0 0-2.1 2.1C1 8.4 1 12 1 12s0 3.6.46 5.3a3 3 0 0 0 2.1 2.1C5.3 20 12 20 12 20s6.7 0 8.44-.6a3 3 0 0 0 2.1-2.1C23 15.6 23 12 23 12zM9.75 15.5v-7l6 3.5-6 3.5z"/></svg></a>
+          <a href="#" aria-label="Messenger"><svg width="17" height="17" viewBox="0 0 24 24" fill="#fff"><path d="M12 2C6.48 2 2 6.15 2 11.27c0 2.91 1.44 5.5 3.7 7.2V22l3.38-1.86c.9.25 1.87.38 2.92.38 5.52 0 10-4.15 10-9.27C22 6.15 17.52 2 12 2zm1.02 12.5-2.55-2.72-4.98 2.72L10.98 9l2.6 2.72L18.5 9l-5.48 5.5z"/></svg></a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>কুইক লিংক</h4>
+        <ul class="footer-links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#testimonials">Testimonials</a></li>
+          <li><a href="#faq">FAQ</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>যোগাযোগ</h4>
+        <ul class="footer-contact">
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg> 01914726066</li>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16v16H4z" opacity="0"/><path d="M22 6 12 13 2 6"/><path d="M2 6h20v12H2z"/></svg> info@drarifulheart.com</li>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg> হার্ট কেয়ার চেম্বার, ধানমন্ডি, ঢাকা</li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>চেম্বারের অবস্থান</h4>
+        <div class="footer-map">
+          <img src="IMAGE-9-map-location.jpg" alt="চেম্বারের ম্যাপ" style="width:100%;height:100%;object-fit:cover;">
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-cta">
+      <h2>আজই অ্যাপয়েন্টমেন্ট বুক করুন</h2>
+      <a href="#appointment" class="btn btn-primary btn-pulse">এখনই বুক করুন</a>
+    </div>
+
+    <div class="footer-bottom">
+      <span>© 2026 Dr.Musfiqur Rahman হার্ট কেয়ার। সর্বস্বত্ব সংরক্ষিত।</span>
+      <span><a href="#">প্রাইভেসি পলিসি</a> · <a href="#">টার্মস অফ সার্ভিস</a></span>
+    </div>
+  </div>
+</footer>
+
+<button class="back-top" id="backTop" aria-label="উপরে যান">
+  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+</button>
+
+<script src="script.js" defer></script>
+</body>
+</html>
